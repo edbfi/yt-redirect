@@ -6,7 +6,7 @@ import { defineConfig, devices } from "@playwright/test";
  * Runs against the real static build rather than the dev server: the build is
  * what ships, and it is the only thing that exercises Astro's Rust compiler and
  * the Svelte hydration output together. Nearly all of this app's behaviour is
- * client-side, so this suite is the smoke job in .github/workflows/ci.yml. Run
+ * client-side, so CI runs this suite against the production build. Run
  * `bun run build` first.
  *
  * The site deploys to the root of a custom domain (no `base` in
