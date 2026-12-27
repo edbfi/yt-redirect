@@ -5,7 +5,7 @@ import { expect, type Page, test } from "@playwright/test";
  *
  * Everything this page does happens in the browser, so this file is what
  * actually covers it: a prerendered Astro page answers 200 with a valid <title>
- * even when the island never hydrates. This suite is the CI smoke job.
+ * even when the island never hydrates. This suite runs as a smoke test in CI.
  */
 
 /**
