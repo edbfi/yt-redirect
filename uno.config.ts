@@ -36,15 +36,6 @@ export default defineConfig({
     }),
   ],
   transformers: [transformerVariantGroup()],
-  /**
-   * `hidden` is toggled by Svelte's `class:hidden={…}` directive (the language
-   * menu and the form's error box), and UnoCSS's default extractor does not read
-   * class directives — it scans `class="…"` string literals. Verified by removing
-   * this line: `.hidden{display:none}` then disappears from the built CSS and the
-   * menu is permanently open. The alternative is repeating the literal in the
-   * static class attribute, which puts a duplicate `hidden` in the rendered HTML.
-   */
-  safelist: ["hidden"],
   content: {
     pipeline: {
       include: [
