@@ -124,8 +124,10 @@ function closeOnOutsideClick(event: MouseEvent): void {
       bind:this={menu}
       id="language-menu"
       role="menu"
-      class:hidden={!open}
-      class="absolute right-0 mt-2 w-40 bg-white dark:bg-slate-800 rounded-lg shadow-xl border border-slate-200 dark:border-slate-700 overflow-hidden z-10"
+      class={[
+        "absolute right-0 mt-2 w-40 bg-white dark:bg-slate-800 rounded-lg shadow-xl border border-slate-200 dark:border-slate-700 overflow-hidden z-10",
+        !open && "hidden",
+      ]}
     >
       <button
         type="button"

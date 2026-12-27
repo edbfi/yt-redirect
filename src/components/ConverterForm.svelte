@@ -126,8 +126,10 @@ function convert(event: SubmitEvent): void {
     <div
       id="error-message"
       role="alert"
-      class:hidden={errorKey === null}
-      class="p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg"
+      class={[
+        "p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg",
+        errorKey === null && "hidden",
+      ]}
     >
       <p class="text-sm text-red-600 dark:text-red-400 flex items-start gap-2">
         <svg
