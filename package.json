@@ -35,6 +35,11 @@
     "typescript": "6.0.3",
     "unocss": "66.14.0"
   },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "7.0.0"
+    }
+  },
   "keywords": [
     "youtube",
     "converter",
