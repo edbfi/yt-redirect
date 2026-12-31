@@ -32,7 +32,7 @@
     "@unocss/astro": "66.15.0",
     "@unocss/reset": "66.15.0",
     "svelte-check": "4.8.2",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "unocss": "66.15.0"
   },
   "overrides": {
