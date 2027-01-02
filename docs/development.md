@@ -4,6 +4,7 @@
 | --- | --- |
 | `bun run dev` | Starts the dev server at `localhost:4321` |
 | `bun run build` | Builds the static site to `dist/` |
+| `bun run preview` | Serves the built site at `localhost:4321` |
 | `bun run check` | Type-checks the Astro and Svelte files |
 | `bun run lint` | Checks formatting and lint rules; `bun run lint:fix` applies safe fixes |
 | `bun test` | Runs the unit tests for the link converter |
