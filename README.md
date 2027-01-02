@@ -18,7 +18,7 @@
   <a href="https://github.com/edbfi/yt-redirect/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--or--later-blue?style=flat" alt="License: AGPL-3.0-or-later"></a>
 </p>
 
-Paste a YouTube link at [yt.edb.fi](https://yt.edb.fi) and it opens on yout-ube.com, a separate site that plays the video without the rest of the YouTube page.
+Paste a YouTube link at [yt.edb.fi](https://yt.edb.fi) and it opens through yout-ube.com, a separate site, in YouTube's own player without the rest of the page.
 
 <p align="center">
   <img src="images/preview.gif" alt="A YouTube link is pasted into yt-redirect. After Convert and Open is selected, the video Big Buck Bunny plays across the whole window." width="720">
@@ -30,9 +30,9 @@ Paste a YouTube link at [yt.edb.fi](https://yt.edb.fi) and it opens on yout-ube.
 2. Paste a link to a video, Short or live stream, from YouTube or YouTube Music.
 3. Select **Convert and Open**.
 
-Start times and playlists are kept when the link also points to a video.
+A start time in seconds (`t=90`) or a public playlist is kept when the link also points to a video.
 
-The link is converted in your browser. Opening the result sends the video ID, and any start time or playlist, to yout-ube.com and then to YouTube.
+The link is converted in your browser. Opening the result sends the video ID, and any start time or playlist, to yout-ube.com, which uses Google Analytics, and then to YouTube.
 
 ## Run it locally
 
